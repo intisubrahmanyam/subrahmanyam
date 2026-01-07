@@ -1,0 +1,48 @@
+// Step 1: Include standard input-output library
+#include <stdio.h>
+
+int main() {
+    // Step 2: Declare variables
+    double num1, num2;   // numbers can be decimal, so use double
+    char op;             // operator (+, -, *, /)
+
+    // Step 3: Ask user for input
+    printf("Enter first number: ");
+    scanf("%lf", &num1);   // %lf for double
+
+    printf("Enter second number: ");
+    scanf("%lf", &num2);
+
+    printf("Enter operator (+, -, *, /): ");
+    scanf(" %c", &op);     // space before %c to ignore newline
+
+    // Step 4: Use switch-case to perform operation
+    switch(op) {
+        case '+':
+            printf("Result: %.2lf\n", num1 + num2);
+            break;
+
+        case '-':
+            printf("Result: %.2lf\n", num1 - num2);
+            break;
+
+        case '*':
+            printf("Result: %.2lf\n", num1 * num2);
+            break;
+
+        case '/':
+            // Step 5: Handle division by zero
+            if (num2 == 0) {
+                printf("Error: Division by zero is not allowed!\n");
+            } else {
+                printf("Result: %.2lf\n", num1 / num2);
+            }
+            break;
+
+        default:
+            // Step 6: Handle invalid operator
+            printf("Error: Invalid operator entered!\n");
+    }
+
+    return 0; // End of program
+}

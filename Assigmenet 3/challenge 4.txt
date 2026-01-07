@@ -1,0 +1,47 @@
+// Step 1: Include standard input-output library
+#include <stdio.h>
+
+int main() {
+    int num, i, isPrime = 1;  // isPrime flag (1 = prime, 0 = not prime)
+
+    // Step 2: Ask user for input
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    // Step 3: Check even or odd
+    if (num % 2 == 0) {
+        printf("%d is Even\n", num);
+    } else {
+        printf("%d is Odd\n", num);
+    }
+
+    // Step 4: Check positive, negative, or zero
+    if (num > 0) {
+        printf("%d is Positive\n", num);
+    } else if (num < 0) {
+        printf("%d is Negative\n", num);
+    } else {
+        printf("%d is Zero\n", num);
+    }
+
+    // Step 5: Prime check using loop
+    if (num <= 1) {
+        isPrime = 0;  // 0 and 1 are not prime
+    } else {
+        for (i = 2; i <= num / 2; i++) {
+            if (num % i == 0) {
+                isPrime = 0;  // Found a divisor, not prime
+                break;
+            }
+        }
+    }
+
+    // Step 6: Print prime result
+    if (isPrime == 1) {
+        printf("%d is Prime\n", num);
+    } else {
+        printf("%d is Not Prime\n", num);
+    }
+
+    return 0; // End of program
+}

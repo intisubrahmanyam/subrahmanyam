@@ -1,0 +1,10 @@
+Goal: Core C skill.
+Requirements
+• Swap two numbers using pointers
+• Print addresses and values
+• Traverse array using pointers
+Constraints
+• No array indexing allowed
+Concepts Learned
+• Pointers
+• Memory addresses

@@ -1,0 +1,17 @@
+// Step 1: Include the standard input-output header file
+#include <stdio.h>
+
+// Step 2: Define the main function where program execution begins
+int main() {
+    // Step 3: Print your name using printf
+    printf("Name: Subrahmanyam\n");  // \n moves to the next line
+
+    // Step 4: Print your age
+    printf("Age: 20\n");  // Replace 20 with your actual age
+
+    // Step 5: Print your country
+    printf("Country: India\n");  // Replace India with your country
+
+    // Step 6: Return 0 to indicate successful program execution
+    return 0;
+}

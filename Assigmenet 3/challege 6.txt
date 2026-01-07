@@ -1,0 +1,48 @@
+// Step 1: Include standard input-output library
+#include <stdio.h>
+
+int main() {
+    int n, i;              // n = number of elements, i = loop counter
+    float sum = 0, avg;    // sum and average
+    float largest, smallest;
+
+    // Step 2: Ask user for number of elements
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    // Step 3: Declare array with size n (Variable Length Array in C99)
+    float arr[n];
+
+    // Step 4: Read elements into array
+    printf("Enter %d elements:\n", n);
+    for (i = 0; i < n; i++) {
+        scanf("%f", &arr[i]);
+    }
+
+    // Step 5: Initialize largest and smallest with first element
+    largest = smallest = arr[0];
+
+    // Step 6: Iterate through array to compute sum, largest, smallest
+    for (i = 0; i < n; i++) {
+        sum += arr[i];  // add each element to sum
+
+        if (arr[i] > largest) {
+            largest = arr[i];
+        }
+        if (arr[i] < smallest) {
+            smallest = arr[i];
+        }
+    }
+
+    // Step 7: Calculate average
+    avg = sum / n;
+
+    // Step 8: Print results neatly
+    printf("\n--- Results ---\n");
+    printf("Sum      : %.2f\n", sum);
+    printf("Average  : %.2f\n", avg);
+    printf("Largest  : %.2f\n", largest);
+    printf("Smallest : %.2f\n", smallest);
+
+    return 0; // End of program
+}

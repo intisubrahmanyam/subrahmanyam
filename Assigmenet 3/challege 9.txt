@@ -1,0 +1,13 @@
+Goal: Modular programming.
+Requirements
+• Create functions for:
+o Add
+o Subtract
+o Multiply
+o Divide
+• Call them from main
+Constraints
+• Each function must return a value
+Concepts Learned
+• Functions
+• Reusability
